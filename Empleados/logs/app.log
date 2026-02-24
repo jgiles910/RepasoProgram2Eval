@@ -1,0 +1,72 @@
+Feb 22, 2026 3:08:33 AM logs.LoggerEjemplo main
+SEVERE: Mensaje SEVERE → error crítico
+Feb 22, 2026 3:08:33 AM logs.LoggerEjemplo main
+WARNING: Mensaje WARNING → posible problema
+Feb 22, 2026 3:08:33 AM logs.LoggerEjemplo main
+INFO: Mensaje INFO → información general
+Feb 22, 2026 3:08:33 AM logs.LoggerEjemplo main
+CONFIG: Mensaje CONFIG → configuración
+Feb 22, 2026 3:08:33 AM logs.LoggerEjemplo main
+FINE: Mensaje FINE → debug básico
+Feb 22, 2026 3:08:33 AM logs.LoggerEjemplo main
+FINER: Mensaje FINER → debug detallado
+Feb 22, 2026 3:08:33 AM logs.LoggerEjemplo main
+FINEST: Mensaje FINEST → debug extremo
+Feb 22, 2026 3:08:33 AM logs.LoggerEjemplo main
+SEVERE: Ocurrió una excepción: índice fuera de rango
+java.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 3
+	at logs.LoggerEjemplo.main(LoggerEjemplo.java:47)
+
+Feb 22, 2026 3:08:33 AM logs.LoggerEjemplo main
+INFO: Fin del programa
+Feb 22, 2026 3:19:03 AM logs.LoggerEjemplo main
+SEVERE: Mensaje SEVERE → error crítico
+Feb 22, 2026 3:19:04 AM logs.LoggerEjemplo main
+WARNING: Mensaje WARNING → posible problema
+Feb 22, 2026 3:19:04 AM logs.LoggerEjemplo main
+INFO: Mensaje INFO → información general
+Feb 22, 2026 3:19:04 AM logs.LoggerEjemplo main
+CONFIG: Mensaje CONFIG → configuración
+Feb 22, 2026 3:19:04 AM logs.LoggerEjemplo main
+FINE: Mensaje FINE → debug básico
+Feb 22, 2026 3:19:04 AM logs.LoggerEjemplo main
+FINER: Mensaje FINER → debug detallado
+Feb 22, 2026 3:19:04 AM logs.LoggerEjemplo main
+FINEST: Mensaje FINEST → debug extremo
+Feb 22, 2026 3:19:04 AM logs.LoggerEjemplo main
+SEVERE: Ocurrió una excepción: índice fuera de rango
+java.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 3
+	at logs.LoggerEjemplo.main(LoggerEjemplo.java:45)
+
+Feb 22, 2026 3:19:04 AM logs.LoggerEjemplo main
+INFO: Fin del programa
+Feb 22, 2026 3:19:15 AM logs.LoggerEjemplo main
+SEVERE: Mensaje SEVERE → error crítico
+Feb 22, 2026 3:19:15 AM logs.LoggerEjemplo main
+WARNING: Mensaje WARNING → posible problema
+Feb 22, 2026 3:19:15 AM logs.LoggerEjemplo main
+INFO: Mensaje INFO → información general
+Feb 22, 2026 3:19:15 AM logs.LoggerEjemplo main
+CONFIG: Mensaje CONFIG → configuración
+Feb 22, 2026 3:19:15 AM logs.LoggerEjemplo main
+FINE: Mensaje FINE → debug básico
+Feb 22, 2026 3:19:15 AM logs.LoggerEjemplo main
+FINER: Mensaje FINER → debug detallado
+Feb 22, 2026 3:19:15 AM logs.LoggerEjemplo main
+FINEST: Mensaje FINEST → debug extremo
+Feb 22, 2026 3:19:15 AM logs.LoggerEjemplo main
+SEVERE: Ocurrió una excepción: índice fuera de rango
+java.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 3
+	at logs.LoggerEjemplo.main(LoggerEjemplo.java:47)
+
+Feb 22, 2026 3:19:15 AM logs.LoggerEjemplo main
+INFO: Fin del programa
+Feb 22, 2026 3:27:55 AM logs.LoggerConFiltro main
+SEVERE: Mensaje SEVERE → error crítico
+Feb 22, 2026 3:27:55 AM logs.LoggerConFiltro main
+SEVERE: Ocurrió un error al leer el fichero
+Feb 22, 2026 3:27:55 AM logs.LoggerConFiltro main
+SEVERE: Error: índice fuera de rango
+java.lang.ArrayIndexOutOfBoundsException: Index 5 out of bounds for length 3
+	at logs.LoggerConFiltro.main(LoggerConFiltro.java:55)
+
